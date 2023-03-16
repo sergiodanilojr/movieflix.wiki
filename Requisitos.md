@@ -1,0 +1,4 @@
+- Docker Engine instalado na máquina
+- Docker Compose
+- Editor de Texto para códigos (e.g. Visual Studio Code)
+- Persistência
